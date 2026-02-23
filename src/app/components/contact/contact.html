@@ -1,0 +1,53 @@
+<section class="contact" id="contact">
+  <div class="contact-bg-text">CONTACT</div>
+  <div class="contact-inner">
+    <div class="contact-left" appReveal>
+      <div class="sec-label">Contact</div>
+      <h2>LET'S<br>BUILD<br><em>SOMETHING</em><br>REAL.</h2>
+      <p>Whether you're exploring AI strategy, need a technical partner for a complex build, or want to bring research-grade LLM expertise in-house — I'd love to hear about it.</p>
+      <div class="contact-avail">
+        <div class="avail-dot"></div>
+        Accepting engagements · Q3 2025
+      </div>
+    </div>
+    <form class="contact-form" appReveal [revealDelay]="2" (ngSubmit)="onSubmit()">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" [(ngModel)]="form.name" name="name" placeholder="Jane Smith" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" [(ngModel)]="form.email" name="email" placeholder="jane@company.com" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="company">Company</label>
+          <input type="text" id="company" [(ngModel)]="form.company" name="company" placeholder="Acme Corp">
+        </div>
+        <div class="form-field">
+          <label for="type">Engagement Type</label>
+          <select id="type" [(ngModel)]="form.type" name="type">
+            <option value="">Select...</option>
+            <option>AI Strategy &amp; Roadmap</option>
+            <option>MVP / Product Development</option>
+            <option>Enterprise Integration</option>
+            <option>Workshop / Training</option>
+            <option>Research Collaboration</option>
+            <option>Advisory / Fractional</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="message">Project Brief</label>
+        <textarea id="message" [(ngModel)]="form.message" name="message" placeholder="Describe your project, challenge, or question." required></textarea>
+      </div>
+      <div class="form-submit">
+        <button type="submit" class="btn-gold submit-btn" [disabled]="submitting">
+          {{ submitted ? 'Message Sent ★' : (submitting ? 'Sending...' : 'Send Message ★') }}
+        </button>
+      </div>
+    </form>
+  </div>
+</section>

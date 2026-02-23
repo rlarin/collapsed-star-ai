@@ -1,0 +1,30 @@
+<section class="research" id="research">
+  <div class="research-header">
+    <div>
+      <div class="sec-label" appReveal>Publications</div>
+      <h2 appReveal [revealDelay]="1">SELECTED<br>RESEARCH</h2>
+    </div>
+    <a href="#" class="btn-line desktop-only" appReveal>Google Scholar ↗</a>
+  </div>
+  <table class="research-table" appReveal [revealDelay]="2">
+    <thead>
+      <tr>
+        <th>Year</th>
+        <th>Venue</th>
+        <th>Title &amp; Abstract</th>
+        <th>Links</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of papers">
+        <td><span class="r-year">{{ p.year }}</span></td>
+        <td><span class="r-venue">{{ p.venue }}</span></td>
+        <td>
+          <div class="r-title">{{ p.title }}</div>
+          <div class="r-abstract">{{ p.abstract }}</div>
+        </td>
+        <td><a [href]="p.pdfUrl" class="r-link">PDF ↗</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>

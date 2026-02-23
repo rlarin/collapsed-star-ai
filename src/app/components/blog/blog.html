@@ -1,0 +1,24 @@
+<section class="blog" id="insights">
+  <div class="blog-header">
+    <div>
+      <div class="sec-label" appReveal>Insights</div>
+      <h2 appReveal [revealDelay]="1">LATEST<br>THINKING</h2>
+    </div>
+    <a href="#" class="btn-line desktop-only" appReveal>All essays ↗</a>
+  </div>
+  <div class="blog-list" appReveal [revealDelay]="2">
+    <div class="blog-item" *ngFor="let post of posts">
+      <div class="blog-num desktop-only">{{ post.num }}</div>
+      <div class="blog-content">
+        <span class="blog-cat">{{ post.category }}</span>
+        <div class="blog-title">{{ post.title }}</div>
+        <div class="blog-excerpt">{{ post.excerpt }}</div>
+      </div>
+      <div class="blog-meta desktop-only">
+        <span class="blog-date">{{ post.date }}</span>
+        <span class="blog-time">{{ post.readTime }}</span>
+        <div class="read-arrow">↗</div>
+      </div>
+    </div>
+  </div>
+</section>

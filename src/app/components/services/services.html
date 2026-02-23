@@ -1,0 +1,18 @@
+<section class="services" id="services">
+  <div class="services-header">
+    <div>
+      <div class="sec-label" appReveal>Services</div>
+      <h2 appReveal [revealDelay]="1">WHAT I<br>BUILD</h2>
+    </div>
+    <a href="#contact" class="btn-line desktop-only" appReveal>Discuss your project ↗</a>
+  </div>
+  <div class="services-grid" appReveal [revealDelay]="2">
+    <div class="service-card" *ngFor="let s of services" [attr.data-num]="s.num">
+      <div class="service-title">{{ s.title }}</div>
+      <p class="service-desc">{{ s.desc }}</p>
+      <ul class="service-features">
+        <li *ngFor="let f of s.features">{{ f }}</li>
+      </ul>
+    </div>
+  </div>
+</section>

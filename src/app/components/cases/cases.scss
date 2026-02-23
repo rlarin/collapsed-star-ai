@@ -1,0 +1,27 @@
+.cases { padding: 120px 56px; background: var(--ink-2); }
+.cases-header { margin-bottom: 72px; }
+.cases-header h2 { font-size: clamp(52px, 6.5vw, 96px); line-height: 0.92; }
+.case-row {
+  display: grid; grid-template-columns: 80px 1fr auto;
+  gap: 0 60px; align-items: start; padding: 56px 0;
+  border-bottom: 1px solid var(--border); cursor: none;
+  position: relative; transition: background 0.2s;
+  &:first-of-type { border-top: 1px solid var(--border); }
+  &::before {
+    content: ''; position: absolute; top: 0; left: -56px; right: -56px; bottom: 0;
+    background: var(--ink-3); opacity: 0; transition: opacity 0.3s; pointer-events: none;
+  }
+  &:hover::before { opacity: 1; }
+  & > * { position: relative; }
+}
+.case-idx { font-family: 'Bebas Neue', sans-serif; font-size: 64px; line-height: 1; color: rgba(245,240,232,0.08); margin-top: -8px; user-select: none; }
+.case-client { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+.case-title { font-family: 'Bebas Neue', sans-serif; font-size: 34px; letter-spacing: 0.04em; line-height: 1; margin-bottom: 16px; color: var(--cream); }
+.case-desc { font-size: 13px; color: var(--cream-3); line-height: 1.8; max-width: 520px; margin-bottom: 20px; }
+.case-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.case-tag { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 12px; border: 1px solid var(--border-2); color: var(--cream-3); }
+.case-metrics { display: flex; flex-direction: column; gap: 28px; text-align: right; min-width: 160px; }
+.case-metric-val { font-family: 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; color: var(--gold); display: block; letter-spacing: 0.02em; }
+.case-metric-label { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream-3); margin-top: 2px; }
+@media (max-width: 1100px) { .case-row { grid-template-columns: 60px 1fr; } }
+@media (max-width: 768px) { .cases { padding: 80px 24px; } .case-row { grid-template-columns: 1fr; } .case-idx { display: none; } }

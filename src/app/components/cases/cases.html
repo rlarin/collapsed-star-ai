@@ -1,0 +1,23 @@
+<section class="cases" id="cases">
+  <div class="cases-header">
+    <div class="sec-label" appReveal>Impact</div>
+    <h2 appReveal [revealDelay]="1">CASE<br>STUDIES</h2>
+  </div>
+  <div class="case-row" *ngFor="let c of cases" appReveal>
+    <div class="case-idx">{{ c.idx }}</div>
+    <div class="case-body">
+      <div class="case-client">{{ c.client }}</div>
+      <div class="case-title">{{ c.title }}</div>
+      <p class="case-desc">{{ c.desc }}</p>
+      <div class="case-tags">
+        <span class="case-tag" *ngFor="let tag of c.tags">{{ tag }}</span>
+      </div>
+    </div>
+    <div class="case-metrics desktop-only">
+      <div *ngFor="let m of c.metrics">
+        <span class="case-metric-val" [appCounter]="m.value" [counterSuffix]="m.suffix">0{{ m.suffix }}</span>
+        <span class="case-metric-label">{{ m.label }}</span>
+      </div>
+    </div>
+  </div>
+</section>

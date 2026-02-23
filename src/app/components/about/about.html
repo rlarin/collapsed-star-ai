@@ -1,0 +1,18 @@
+<section class="about" id="about">
+  <div class="about-copy">
+    <div class="sec-label" appReveal>About</div>
+    <h2 appReveal [revealDelay]="1">Research<br>Grounded.<br><em>Ruthlessly</em><br>Applied.</h2>
+    <p class="about-body" appReveal [revealDelay]="2">PhD in Machine Learning from ETH Zürich. 8 years at the intersection of fundamental AI research and enterprise systems — formerly a Senior Research Scientist at DeepMind, then Head of AI at a Series B fintech that scaled to $2B.</p>
+    <p class="about-body" appReveal [revealDelay]="2">Now I work independently with organizations that want to build AI systems they can trust, deploy, and grow — without burning capital on misaligned experiments.</p>
+    <div class="about-credential" appReveal [revealDelay]="3">
+      <div class="about-credential-title">// CURRENT STATUS</div>
+      <p>Accepting new engagements · Q3 2025<br>Limited to 3 active clients at a time<br>Available for advisory, fractional, &amp; project roles</p>
+    </div>
+  </div>
+  <div class="about-panel">
+    <div class="about-number-art" appReveal>09</div>
+    <ul class="expertise-list" appReveal [revealDelay]="1">
+      <li *ngFor="let item of expertise">{{ item }}</li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+.about {
+  padding: 140px 56px;
+  display: grid; grid-template-columns: 5fr 4fr; gap: 100px; align-items: start;
+}
+.about-copy h2 {
+  font-size: clamp(52px, 6.5vw, 96px); line-height: 0.92; margin-bottom: 40px;
+  em { color: var(--gold); font-style: italic; }
+}
+.about-body { font-size: 16px; color: var(--cream-2); line-height: 1.85; margin-bottom: 20px; max-width: 500px; }
+.about-credential {
+  margin-top: 40px; padding: 24px 28px; border-left: 2px solid var(--gold); background: var(--ink-2);
+  &-title { font-family: 'Bebas Neue', sans-serif; font-size: 14px; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 6px; }
+  p { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--cream-3); line-height: 1.6; }
+}
+.about-panel { position: sticky; top: 120px; }
+.about-number-art {
+  font-family: 'Bebas Neue', sans-serif; font-size: clamp(120px, 15vw, 200px);
+  line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(240,165,0,0.2);
+  margin-bottom: -20px; margin-left: -8px; user-select: none;
+}
+.expertise-list {
+  list-style: none;
+  li {
+    padding: 14px 0; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 14px;
+    font-size: 13px; color: var(--cream-2);
+    transition: color 0.2s, padding-left 0.2s; cursor: default;
+    &::before { content: '↗'; font-family: 'Space Mono', monospace; font-size: 11px; color: var(--gold); transition: transform 0.2s; }
+    &:hover { color: var(--cream); padding-left: 8px; &::before { transform: rotate(45deg); } }
+  }
+}
+@media (max-width: 1100px) { .about { grid-template-columns: 1fr; gap: 60px; } .about-panel { position: static; } }
+@media (max-width: 768px) { .about { padding: 80px 24px; } }
